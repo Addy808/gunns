@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You ❤️</title>
+
+<style>
+    body, html {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        font-family: Arial, sans-serif;
+    }
+
+    /* Page 1 */
+    #page1 {
+        height: 100%;
+        background-color: #f8f8ff; /* pearl white */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* Background Text */
+    #page1 h1 {
+        position: absolute;
+        font-size: 70px;
+        color: lavender;
+        opacity: 0.3;
+        text-align: center;
+    }
+
+    /* Button */
+    button {
+        padding: 15px 30px;
+        font-size: 18px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        background-color: purple;
+        color: white;
+        z-index: 2;
+    }
+
+    /* Page 2 */
+    #page2 {
+    display: none;
+    height: 100vh;
+    width: 100vw;
+
+    /* Pleasant soft background */
+    background: linear-gradient(120deg, #e6e6fa, #f8f0ff, #ffe6f0);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+    /* Dialogue Box */
+    .dialogue-box {
+    width: 80%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 20px;
+
+    background-image: url('gunnu.jpg'); /* keep this */
+    background-size: cover;
+    background-position: center;
+
+    background-color: rgba(0,0,0,0.4);
+    background-blend-mode: darken;
+
+    color: white;
+    text-align: center;
+
+    /* Soft glow effect */
+    box-shadow: 0 0 40px rgba(255, 182, 193, 0.6);
+}
+
+    .heart {
+        color: red;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Page 1 -->
+<div id="page1">
+    <h1>I LOVE YOU ❤️</h1>
+    <button onclick="goToPage2()">Click Here</button>
+</div>
+
+<!-- Page 2 -->
+<div id="page2">
+    <div class="dialogue-box">
+        <p>
+            I Love You <span class="heart">❤️</span><br><br>
+            Mera wo mtlb nhi tha bs subeh se baat ni hui thi na tujh dekha tha 
+            tb bola wo frustration mai... tujh jis din na dekhu frustration hone lgti hai, 
+            ha shayad tujhe natak lge pr hota h mere saath hmesha se ye ❤️
+            <br><br>
+            <b>I am sorry!</b>
+        </p>
+    </div>
+</div>
+
+<!-- Music -->
+<audio id="bgm" loop>
+    <source src="bairan.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function goToPage2() {
+    document.getElementById("page1").style.display = "none";
+    document.getElementById("page2").style.display = "flex";
+
+    document.getElementById("bgm").play();
+}
+</script>
+
+</body>
+</html>
